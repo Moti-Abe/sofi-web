@@ -12,11 +12,11 @@
 - Main scripts: ../assets/js/main.js
 - Main styles (compiled): ../assets/css/main.css
 - SCSS entrypoint: ../assets/scss/style.scss
-- Contact form page: ../contact.html
+- Contact section and handler: ../index.html#contact, ../contact_process.php
 - Contact handler: ../contact_process.php
 
 ## Development workflow
-- Edit HTML files directly (index.html, about.html, pricing.html, etc.).
+- Edit the single-page site markup directly in ../index.html.
 - For styles: update SCSS in assets/scss and recompile externally if needed, or edit compiled CSS in assets/css for quick changes.
 - For scripts: update assets/js/*.js and ensure dependencies remain in assets/js/vendor.
 

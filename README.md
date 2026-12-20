@@ -11,6 +11,7 @@ https://digital-trainer-app.vercel.app
 -  Pricing plans (Free, Standard, Premium)
 -  Gallery section
 -  Contact information
+-  Single-page navigation with smooth scrolling
 -  Fully responsive design
 -  Deployed on Vercel
 
@@ -32,7 +33,7 @@ This project was built to:
 
 ## 🔮 Future Improvements
 
--  Add Exercises detail pages
+-  Add more workout details to the Exercises section
 -  User authentication (login/signup)
 -  Workout progress tracking
 -  Diet & nutrition plans
